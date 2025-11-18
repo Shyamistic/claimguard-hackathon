@@ -1,0 +1,11 @@
+# Ignore Python
+venv/
+__pycache__/
+*.pyc
+
+# Ignore node
+node_modules/
+.DS_Store
+
+# Ignore secrets
+.env
